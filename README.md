@@ -4,8 +4,6 @@ This repository contains a construction of a complex abelian fourfold and an int
 
 The construction applies to every smooth cubic threefold with a marked Eckardt point. It quotients the Albanese variety of its Fano surface by the elliptic curve of lines through that point. The quotient surface has characteristic cycle $\Lambda_X+2\Lambda_0$, conormal Gauss degree $24$, and generic twisted Hodge multiplicities $(6,14,6)$. The ambient fourfolds form a seven-dimensional polarized family of type $(1,2,2,2)$.
 
-Authoritative source revised October 21, 2026. The corrected PDF and SHA-256 checksums were rebuilt from that source in GitHub Actions.
-
 ## Manuscript
 
 - [PDF](output/pdf/Litt_Problem_13_F4.pdf)
@@ -13,9 +11,15 @@ Authoritative source revised October 21, 2026. The corrected PDF and SHA-256 che
 
 ## Computational verification
 
-The [exact Albert Hessian audit](verification/verify_albert_hessian.py) verifies, independently of the manuscript's quoted ranks, that the norm-cubic Hessians at the diagonal Albert rank-one and rank-two representatives have ranks 10 and 18 (kernel dimensions 17 and 9). It uses the fact that the octonionic trilinear term has zero Hessian at diagonal points, so a nondegenerate 8-dimensional quadratic model suffices. The [GitHub Actions check](.github/workflows/verify-albert-hessian.yml) reproduces these exact ranks.
+The [Albert Hessian verification](verification/verify_albert_hessian.py) computes the symbolic Hessian at diagonal elements of the Albert algebra. It checks the full diagonal block decomposition, its determinant, the dimension of the Albert module, and all eight coordinate-support patterns. In particular, it recovers Hessian ranks $10$ and $18$ at the rank-one and rank-two diagonal representatives, with radical dimensions $17$ and $9$.
 
-This validates one key algebraic lemma, **not** the Fano geometry, the full Tannakian reduction, or the external classification of irreducible subgroups of F4.
+The octonionic triple product is trilinear in the three off-diagonal blocks, so its second derivatives vanish at diagonal points. The calculation therefore verifies the Hessian ranks used in the Albert-norm argument; it does not certify the Fano-surface geometry, the Tannakian pushforward argument, or the classification of irreducible subgroups of $F_4$.
+
+Run the check with Python 3 and SymPy:
+
+~~~bash
+python verification/verify_albert_hessian.py
+~~~
 
 ## Build
 
@@ -25,26 +29,10 @@ make
 
 This writes the PDF to `output/pdf/Litt_Problem_13_F4.pdf` and the PDF and TeX checksums to `SHA256SUMS.txt`.
 
-## Publication record
+## References
 
-- [Current corrected release: v2.1.0](https://github.com/FDmd233/litt-problem-13-f4/releases/tag/v2.1.0) — snapshot PDF, complete LaTeX source, and portable SHA-256 checksums.
-- [Previous release: v2.0.0](https://github.com/FDmd233/litt-problem-13-f4/releases/tag/v2.0.0).
-- [First release: v1.0.0-preprint](https://github.com/FDmd233/litt-problem-13-f4/releases/tag/v1.0.0-preprint).
-
-The `main`-branch PDF is continuously updated; release tags remain fixed snapshots for version tracking.
+The manuscript cites the geometric and representation-theoretic sources used in the construction, including Clemens--Griffiths on the intermediate Jacobian of the cubic threefold, Roulleau on elliptic curves on Fano surfaces, Krämer on Fano surfaces and characteristic cycles, and Krämer--Lehn--Maculan on exceptional Tannaka groups.
 
 ## Authorship and assistance
 
-The manuscript is signed OpenAI. OpenAI GPT-5.6 Sol was used during parts of the earlier drafting and checking process. OpenAI ChatGPT/Codex was used for the present revision, examination of the arguments and references, and LaTeX checks. This statement records assistance and does not imply journal review or acceptance.
-
-
-## Proof correction and verification scope
-
-The revised proof states and proves a restricted tensor pushforward lemma
-for the semismall quotient construction. The previously overbroad functor
-claim is no longer used. The committed PDF is rebuilt from the corrected
-TeX source by [the build workflow](.github/workflows/build-audited-pdf.yml),
-which checks compilation, references, manuscript hygiene, and checksums.
-
-These checks support reproducibility. They are not a substitute for
-independent mathematical peer review of the full proof.
+The manuscript is signed OpenAI. OpenAI GPT-5.6 Sol was used during parts of the earlier drafting and checking process. OpenAI ChatGPT/Codex was used for the present revision and for mathematical and computational checks. This statement records assistance and does not imply journal review or acceptance.
