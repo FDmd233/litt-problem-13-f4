@@ -1,14 +1,14 @@
 # A Realization of F4 for Litt Problem No. 13
 
-This repository contains a construction of a complex abelian fourfold and an integral surface whose full convolution Tannaka pair is $(F_4,V_{26})$.
+This repository contains a construction of a complex abelian fourfold and an integral surface whose full convolution Tannaka pair is $`(F_4,V_{26})`$.
 
-The construction applies to every smooth cubic threefold with a marked Eckardt point. It quotients the Albanese variety of its Fano surface by the elliptic curve of lines through that point. The intersection complex of the image surface has characteristic cycle $\Lambda_X+2\Lambda_0$, conormal Gauss degree $24$, and generic twisted Hodge multiplicities $(6,14,6)$. The ambient fourfolds form a seven-dimensional polarized family of type $(1,2,2,2)$.
+The construction applies to every smooth cubic threefold with a marked Eckardt point. It quotients the Albanese variety of its Fano surface by the elliptic curve of lines through that point. The intersection complex of the image surface has characteristic cycle $`\Lambda_X+2\Lambda_0`$, conormal Gauss degree $`24`$, and generic twisted Hodge multiplicities $`(6,14,6)`$. The ambient fourfolds form a seven-dimensional polarized family of type $`(1,2,2,2)`$.
 
-Authoritative source revised October 21, 2026. The corrected PDF and SHA-256 checksums were rebuilt from that source in GitHub Actions.
+The manuscript gives a proposed solution to the F₄ case of [Litt Problem 13](https://www.problemsilike.com/13). The other cases are outside its scope.
 
 ## Manuscript
 
-- [PDF](output/pdf/Litt_Problem_13_F4.pdf)
+- [Latest manuscript PDF (`main`)](output/pdf/Litt_Problem_13_F4.pdf)
 - [Complete LaTeX source](Litt_Problem_13_F4.tex)
 
 ## Computational verification
@@ -27,11 +27,11 @@ This writes the PDF to `output/pdf/Litt_Problem_13_F4.pdf` and the PDF and TeX c
 
 ## Publication record
 
-- [Current corrected release: v2.1.0](https://github.com/FDmd233/litt-problem-13-f4/releases/tag/v2.1.0) — snapshot PDF, complete LaTeX source, and portable SHA-256 checksums.
+- [Archived release snapshot: v2.1.0](https://github.com/FDmd233/litt-problem-13-f4/releases/tag/v2.1.0) — snapshot PDF, complete LaTeX source, and portable SHA-256 checksums.
 - [Previous release: v2.0.0](https://github.com/FDmd233/litt-problem-13-f4/releases/tag/v2.0.0).
 - [First release: v1.0.0-preprint](https://github.com/FDmd233/litt-problem-13-f4/releases/tag/v1.0.0-preprint).
 
-The `main`-branch PDF is continuously updated; release tags remain fixed snapshots for version tracking.
+The `main`-branch PDF includes revisions made after `v2.1.0`. Use a commit permalink or a release tag when citing a fixed version.
 
 ## Authorship and assistance
 
