@@ -182,10 +182,20 @@ its image is zero: Euler characteristic is the dimension of a
 perverse object in the Tannakian quotient. Thus pushforward kills
 every negligible summand occurring in any generating word, and sends
 the remaining summands into the perverse heart. The induced
-operation on the Karoubian tensor-generated semisimple category
-respects morphisms and is exact, rigid and symmetric monoidal.
-Its image tensor-generates $\langle Rq_*K\rangle_\otimes$.
-Tannaka duality gives the claimed closed immersion.
+operation is well defined on morphisms. To see this, write a generating
+word as $P\oplus T$ before quotienting, with $P$ the sum of the
+nonnegligible perverse summands and $T$ the sum of the shifted negligible
+summands. Between two such words only the $P\to P'$ block survives in
+the source quotient. Morphisms between $P$ and $P'$ are unchanged by the
+Serre quotient, since neither object has a negligible subobject or
+quotient. Every morphism with zero such block factors through
+$T\oplus T'$. Its pushforward is zero in the target quotient by the
+preceding argument. The usual convolution and duality isomorphisms
+therefore descend to the word images, and extend to their idempotent
+completion. The resulting symmetric tensor functor is exact because
+the categories are semisimple. Every target object is a subquotient of
+an image of a sum of words. The subquotient criterion in Tannaka
+duality gives the claimed closed immersion.
 \end{proof}
 
 \section{The quotient geometry}
