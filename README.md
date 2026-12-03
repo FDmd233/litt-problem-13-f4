@@ -2,7 +2,7 @@
 
 This repository contains a construction of a complex abelian fourfold and an integral surface whose full convolution Tannaka pair is $(F_4,V_{26})$.
 
-The construction applies to every smooth cubic threefold with a marked Eckardt point. It quotients the Albanese variety of its Fano surface by the elliptic curve of lines through that point. The quotient surface has characteristic cycle $\Lambda_X+2\Lambda_0$, conormal Gauss degree $24$, and generic twisted Hodge multiplicities $(6,14,6)$. The ambient fourfolds form a seven-dimensional polarized family of type $(1,2,2,2)$.
+The construction applies to every smooth cubic threefold with a marked Eckardt point. It quotients the Albanese variety of its Fano surface by the elliptic curve of lines through that point. The intersection complex of the image surface has characteristic cycle $\Lambda_X+2\Lambda_0$, conormal Gauss degree $24$, and generic twisted Hodge multiplicities $(6,14,6)$. The ambient fourfolds form a seven-dimensional polarized family of type $(1,2,2,2)$.
 
 Authoritative source revised October 21, 2026. The corrected PDF and SHA-256 checksums were rebuilt from that source in GitHub Actions.
 
